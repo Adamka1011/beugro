@@ -7,6 +7,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "beugro", "beugro\beugro.csp
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "11_30", "11_30\11_30.csproj", "{F112B8DA-89F4-42CD-B0F0-44EE5A2583B1}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "12_01", "12_01\12_01.csproj", "{EA5DDDAF-A36F-467C-BD21-95624CC185D3}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -21,6 +23,10 @@ Global
 		{F112B8DA-89F4-42CD-B0F0-44EE5A2583B1}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{F112B8DA-89F4-42CD-B0F0-44EE5A2583B1}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{F112B8DA-89F4-42CD-B0F0-44EE5A2583B1}.Release|Any CPU.Build.0 = Release|Any CPU
+		{EA5DDDAF-A36F-467C-BD21-95624CC185D3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EA5DDDAF-A36F-467C-BD21-95624CC185D3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EA5DDDAF-A36F-467C-BD21-95624CC185D3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EA5DDDAF-A36F-467C-BD21-95624CC185D3}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
